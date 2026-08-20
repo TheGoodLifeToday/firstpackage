@@ -1,3 +1,3 @@
-module github.com/zhaobin/firstpackage
+module firstpackage
 
 go 1.25.0
